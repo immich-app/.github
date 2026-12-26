@@ -126,6 +126,11 @@
       ]
     },
     {
+      "description": "A lock file only update installs an aliased package under its real name, which replaces the typescript alias and breaks peer resolution",
+      "matchDepNames": ["@typescript/native"],
+      "rangeStrategy": "bump"
+    },
+    {
       "matchPackageNames": ["immich-app/devtools"],
       "matchFileNames": ["**/.github/workflows/org-**"],
       "enabled": false
