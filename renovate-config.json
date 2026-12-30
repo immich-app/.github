@@ -126,6 +126,10 @@
       ]
     },
     {
+      "matchDepNames": ["@typescript/native"],
+      "rangeStrategy": "bump"
+    },
+    {
       "matchPackageNames": ["immich-app/devtools"],
       "matchFileNames": ["**/.github/workflows/org-**"],
       "enabled": false
